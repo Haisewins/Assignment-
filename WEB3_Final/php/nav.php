@@ -11,6 +11,7 @@
                 <li class="nav-item"><a href="pricing.php" class="nav-link">Pricing</a></li>
                 <li class="nav-item"><a href="contactUs.php" class="nav-link">Contact Us</a></li>
                 <li class="nav-item"><a href="faq.php" class="nav-link">F.A.Qs</a></li>
+                <li class="nav-item"><a href="library.php" class="nav-link">F.A.Qs</a></li>
                 <?php if (!empty($_SESSION['user_id'])): ?>
                     <li class="nav-item"><span class="navbar-text px-2">Welcome, <?php echo htmlspecialchars($_SESSION['user_name']); ?></span></li>
                     <li class="nav-item"><a href="#" class="nav-link" onclick="document.getElementById('logoutForm').submit(); return false;">Log Out</a></li>
