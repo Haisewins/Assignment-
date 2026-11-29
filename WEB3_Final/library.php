@@ -8,7 +8,7 @@
     $alertMessage = '';
 
     // Ensure the 6 core categories exist if the categories table is empty
-    $checkCat = $conn->query("SELECT COUNT(*) AS total FROM categories");
+    $checkCat = $pdo->query("SELECT COUNT(*) AS total FROM categories");
     if ($checkCat && (int)($checkCat->fetch_assoc()['total'] ?? 0) === 0) {
         $defaultCategories = [
             ['Mathematics', 'mathematics'],
