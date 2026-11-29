@@ -18,7 +18,7 @@
             ['Social Studies', 'social-studies'],
             ['Exam Prep & Past Papers', 'exam-prep-past-papers'],
         ];
-        $seedStmt = $conn->prepare("INSERT IGNORE INTO categories (name, slug) VALUES (?, ?)");
+        $seedStmt = $pdo->prepare("INSERT IGNORE INTO categories (name, slug) VALUES (?, ?)");
         foreach ($defaultCategories as $dc) {
             $seedStmt->bind_param("ss", $dc[0], $dc[1]);
             $seedStmt->execute();
